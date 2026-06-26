@@ -1,0 +1,78 @@
+.contact-page {
+  padding-top: 3.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.contact-center-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.info-desc {
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin-bottom: 3rem;
+}
+
+.info-cards-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+  width: 100%;
+}
+
+.info-card {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 1.5rem;
+  transition: var(--transition-normal);
+  text-align: left;
+  width: 100%;
+}
+
+.card-link {
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.info-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(139, 92, 246, 0.25);
+  box-shadow: 0 8px 25px rgba(139, 92, 246, 0.1);
+}
+
+.info-icon {
+  width: 24px;
+  height: 24px;
+  color: var(--primary-light);
+}
+
+.info-card h4 {
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+}
+
+.info-card span, .info-link {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  transition: var(--transition-fast);
+}
+
+.card-link:hover .info-link {
+  color: var(--primary-light);
+}
