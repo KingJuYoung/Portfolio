@@ -33,6 +33,12 @@
   font-weight: 800;
   margin-bottom: 1.5rem;
   letter-spacing: -0.02em;
+  word-break: keep-all;
+}
+
+.hero-title-line {
+  display: block;
+  white-space: nowrap;
 }
 
 .hero-desc {
@@ -40,6 +46,7 @@
   color: var(--text-secondary);
   margin-bottom: 2.5rem;
   max-width: 580px;
+  word-break: keep-all;
 }
 
 .hero-actions {
@@ -232,6 +239,10 @@
 }
 
 @media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.2rem;
+  }
+
   .home-page {
     gap: 5rem;
   }

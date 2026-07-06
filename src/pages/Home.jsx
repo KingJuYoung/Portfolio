@@ -29,9 +29,10 @@ export default function Home() {
         <div className="hero-content animate-fade-in-up">
           <span className="hero-subtitle">안녕하세요, 반갑습니다!</span>
           <h1 className="hero-title">
-            안녕하세요, <span className="gradient-text">임주영</span>입니다.
-            <br />
-            신입 풀스택 개발자
+            <span className="hero-title-line">안녕하세요, 풀스택 개발자</span>
+            <span className="hero-title-line">
+              <span className="gradient-text">임주영</span> 입니다.
+            </span>
           </h1>
           <p className="hero-desc">
             Java/Spring 기반의 견고한 백엔드 아키텍처 설계와 React를 활용한 현대적인 프론트엔드 연동을 고루 다루는 개발자입니다. 소통과 기본기에 충실하며 함께 성장하는 것을 지향합니다.
@@ -88,7 +89,7 @@ export default function Home() {
           <span className="section-subtitle">핵심 역량</span>
           <h2 className="section-title">제가 기여할 수 있는 가치</h2>
         </div>
-        
+
         <div className="highlights-grid">
           {highlights.map((hl, idx) => (
             <div key={idx} className="glass-card highlight-card">
